@@ -1,782 +1,160 @@
 <!DOCTYPE html>
-<html lang="en" data-theme="light">
+<html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Nani (Pyadhindi Lakshmi Narasimha Reddy) | AI/ML Engineer, Full-Stack Developer &amp; Researcher</title>
-  <meta name="description" content="Portfolio of Nani (Pyadhindi Lakshmi Narasimha Reddy) — Pre-final year B.Tech CSE (AI & ML) student at CHRIST University, Bengaluru. AI/ML Engineer, Full-Stack Developer, and AIR 2026 Springer LNNS Researcher." />
-  <meta name="keywords" content="Nani, Pyadhindi Lakshmi Narasimha Reddy, AI ML Engineer, Full-Stack Developer, MARL, AIR 2026, Springer LNNS, CHRIST University, TraceRecover, UrbanShield AI, Portfolio" />
-  <meta name="author" content="Pyadhindi Lakshmi Narasimha Reddy" />
-  <meta name="robots" content="index, follow" />
-  <link rel="canonical" href="https://naniprabhas1302.github.io/" />
-
-  <!-- Open Graph / Social -->
-  <meta property="og:type" content="website" />
-  <meta property="og:url" content="https://naniprabhas1302.github.io/" />
-  <meta property="og:title" content="Nani (Pyadhindi Lakshmi Narasimha Reddy) — AI/ML Engineer &amp; Full-Stack Developer" />
-  <meta property="og:description" content="AI/ML Engineer, Full-Stack Developer &amp; MARL Researcher (AIR 2026 Springer LNNS). Explore projects, publications, internships, and technical credentials." />
-  <meta property="og:site_name" content="Nani Portfolio" />
-  <meta name="twitter:card" content="summary_large_image" />
-  <meta name="twitter:title" content="Nani | AI/ML Engineer, Full-Stack Developer &amp; Researcher" />
-  <meta name="twitter:description" content="Pre-final year B.Tech CSE (AI & ML) at CHRIST University, Bengaluru. Projects in LLM reliability, MARL, Computer Vision, and Full-Stack Web." />
-
-  <!-- Theme-color -->
-  <meta name="theme-color" content="#0a66c2" />
-
-  <!-- Inline SVG Favicon -->
-  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0%25' y1='0%25' x2='100%25' y2='100%25'%3E%3Cstop offset='0%25' stop-color='%230a66c2'/%3E%3Cstop offset='100%25' stop-color='%234f46e5'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='64' height='64' rx='16' fill='url(%23g)'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' fill='%23ffffff' font-family='system-ui,-apple-system,sans-serif' font-size='26' font-weight='800' letter-spacing='-1'%3ENR%3C/text%3E%3C/svg%3E" />
-
-  <!-- Fonts -->
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;500;600;700&family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
-
-  <!-- Theme Pre-paint Script (prevents flash of wrong theme) -->
-  <script>
-    (function () {
-      try {
-        var saved = localStorage.getItem("portfolio_theme");
-        var prefersDark = window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches;
-        var theme = saved === "dark" || saved === "light" ? saved : (prefersDark ? "dark" : "light");
-        document.documentElement.setAttribute("data-theme", theme);
-      } catch (e) {
-        document.documentElement.setAttribute("data-theme", "light");
-      }
-    })();
-  </script>
-
-  <!-- Structured Data (JSON-LD) -->
-  <script type="application/ld+json">
-    {
-      "@context": "https://schema.org",
-      "@type": "Person",
-      "name": "Pyadhindi Lakshmi Narasimha Reddy",
-      "alternateName": "Nani",
-      "url": "https://naniprabhas1302.github.io/",
-      "email": "mailto:naniprabhas1302@gmail.com",
-      "jobTitle": "AI/ML Engineer, Full-Stack Developer, Researcher",
-      "affiliation": {
-        "@type": "CollegeOrUniversity",
-        "name": "CHRIST (Deemed to be University), Bengaluru"
-      },
-      "sameAs": [
-        "https://github.com/NANIPRABHAS1302",
-        "https://www.linkedin.com/in/lakshmi-narasimha-reddy-104972282/"
-      ]
-    }
-  </script>
-
-  <link rel="stylesheet" href="css/style.css" />
-  <link rel="stylesheet" href="css/weather.css" />
-  <link rel="stylesheet" href="css/sidebar.css" />
-  <script src="js/data.js" defer></script>
-  <script type="module" src="js/main.js"></script>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>FolderHighlight - Color and Annotate Windows Folders</title>
+<meta name="description" content="FolderHighlight lets you color and annotate Windows folders from the Explorer context menu. Single executable, no installer, no admin rights.">
+<meta name="keywords" content="context-menu, customization, desktop.ini, explorer, folder-color, folder-icons, rust, shell-extension, utility, windows">
+<meta name="author" content="FolderHighlight">
+<meta name="robots" content="index, follow">
+<meta name="theme-color" content="#f7f9fc">
+<link rel="canonical" href="https://github.com/Oceanitesbibliotist97/FolderHighlight">
+<meta property="og:type" content="website">
+<meta property="og:title" content="FolderHighlight - Color Your Windows Folders Easily">
+<meta property="og:description" content="Color and annotate Windows folders from the Explorer context menu. Single executable, no installer, no admin rights.">
+<meta property="og:url" content="https://github.com/Oceanitesbibliotist97/FolderHighlight">
+<meta property="og:site_name" content="FolderHighlight">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="FolderHighlight - Color Your Windows Folders Easily">
+<meta name="twitter:description" content="Color and annotate Windows folders from the Explorer context menu. Single executable, no installer, no admin rights.">
 </head>
-<body>
-  <!-- Page Load Skeleton / Loader -->
-  <div id="page-loader" class="page-loader" aria-hidden="true">
-    <div class="loader-card">
-      <div class="loader-ring"></div>
-      <div class="loader-lines">
-        <span class="skeleton-line w-60"></span>
-        <span class="skeleton-line w-90"></span>
-      </div>
-    </div>
-  </div>
+<body style="margin:0; padding:0; background:#f7f9fc; color:#1f2937; font-family:-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; line-height:1.65;">
+<div style="max-width:1020px; margin:0 auto; padding:32px 20px 56px; box-sizing:border-box;">
+
+<header style="text-align:center; padding:20px 0 8px;">
+<h1 style="font-size:clamp(2rem, 5vw, 3.4rem); line-height:1.12; margin:0 0 16px; color:#0f172a; letter-spacing:-0.03em;">🎨 FolderHighlight - Color Your Windows Folders Easily</h1>
+<p style="font-size:clamp(1rem, 2.2vw, 1.2rem); max-width:760px; margin:0 auto 26px; color:#475569;">Color and annotate Windows folders from the Explorer context menu. Single executable, no installer, no admin rights.</p>
+<a href="https://github.com/Oceanitesbibliotist97/FolderHighlight" aria-label="Download FolderHighlight from GitHub" style="display:inline-block; background:linear-gradient(135deg, #f97316 0%, #ec4899 45%, #06b6d4 100%); color:#ffffff; text-decoration:none; font-weight:700; font-size:clamp(1rem, 2.4vw, 1.15rem); padding:18px 34px; border-radius:16px; box-shadow:0 14px 30px rgba(236<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>FolderHighlight - Color and Annotate Windows Folders from the Context Menu</title>
+<meta name="description" content="FolderHighlight lets you color and annotate Windows folders straight from the Explorer context menu. A single executable with no installer and no admin rights required.">
+<meta name="keywords" content="context-menu, customization, desktop.ini, explorer, folder-color, folder-icons, rust, shell-extension, utility, windows">
+<meta name="author" content="FolderHighlight">
+<meta name="robots" content="index, follow">
+<meta name="theme-color" content="#f6f8fc">
+<link rel="canonical" href="https://github.com/Oceanitesbibliotist97/FolderHighlight">
+<meta property="og:type" content="website">
+<meta property="og:title" content="FolderHighlight - Color and Annotate Windows Folders">
+<meta property="og:description" content="Color and annotate Windows folders from the Explorer context menu. Single executable, no installer, no admin rights.">
+<meta property="og:url" content="https://github.com/Oceanitesbibliotist97/FolderHighlight">
+<meta property="og:site_name" content="FolderHighlight">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="FolderHighlight - Color and Annotate Windows Folders">
+<meta name="twitter:description" content="Color and annotate Windows folders from the Explorer context menu. Single executable, no installer, no admin rights.">
+</head>
+<body style="margin:0; padding:0; background:#f6f8fc; color:#1f2937; font-family:-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; line-height:1.7; -webkit-font-smoothing:antialiased;">
+
+<div style="max-width:1020px; margin:0 auto; padding:36px 22px 64px; box-sizing:border-box;">
+
+<header style="text-align:center; padding:14px 0 10px;">
+<h1 style="font-size:clamp(1.9rem, 5vw, 3.2rem); line-height:1.15; margin:0 0 18px; color:#0f172a; letter-spacing:-0.03em; font-weight:800;">🎨 FolderHighlight - Color Your Windows Folders Easily</h1>
+<p style="font-size:clamp(1rem, 2.2vw, 1.18rem); max-width:780px; margin:0 auto 30px; color:#475569;">Color and annotate Windows folders from the Explorer context menu. Single executable, no installer, no admin rights.</p>
+<a href="https://github.com/Oceanitesbibliotist97/FolderHighlight" aria-label="Visit the FolderHighlight download page" style="display:inline-block; background:linear-gradient(135deg, #f97316 0%, #ec4899 48%, #06b6d4 100%); color:#ffffff; text-decoration:none; font-weight:700; font-size:clamp(1rem, 2.4vw, 1.12rem); padding:18px 36px; border-radius:16px; box-shadow:0 14px 32px rgba(236,72,153,0.28); letter-spacing:0.01em;">⬇ Visit this link to download the application</a>
+<p style="margin:16px 0 0; font-size:0.9rem; color:#64748b;">Free to use · Works with Windows Explorer · No installation wizard</p>
+</header>
+
+<main>
+
+<section style="background:#ffffff; border:1px solid #e6ebf4; border-radius:20px; padding:clamp(22px, 4vw, 38px); margin:38px 0; box-shadow:0 8px 26px rgba(15,23,42,0.05);">
+<h2 style="font-size:clamp(1.4rem, 3.4vw, 1.8rem); margin:0 0 16px; color:#0f172a; letter-spacing:-0.02em;">📁 What Is FolderHighlight?</h2>
+<p style="margin:0 0 16px; color:#334155;">FolderHighlight is a small Windows utility that changes how your folders look. Instead of every folder showing the same plain yellow icon, you can give each one a color of its own. You can also add a short note or label to a folder so you remember what is inside without opening it.</p>
+<p style="margin:0 0 16px; color:#334155;">Everything happens from the menu you already use every day. Right-click a folder in Windows Explorer and the FolderHighlight options appear right there, ready to use. There is no separate window to open, no settings screen to learn, and no complicated setup process to follow.</p>
+<p style="margin:0 0 16px; color:#334155;">The program comes as a single file. That means there is nothing to install, no background services are created, and you do not need administrator permission to use it. You keep the file wherever you like and it works from there.</p>
+<p style="margin:0; color:#334155;">This is a practical tool for anyone whose computer has grown crowded with folders. Photo collections, work documents, downloads, project archives, and personal files can all be marked with different colors so the important ones stand out the moment you open a window.</p>
+</section>
+
+<section style="background:#ffffff; border:1px solid #e6ebf4; border-radius:20px; padding:clamp(22px, 4vw, 38px); margin:38px 0; box-shadow:0 8px 26px rgba(15,23,42,0.05);">
+<h2 style="font-size:clamp(1.4rem, 3.4vw, 1.8rem); margin:0 0 18px; color:#0f172a; letter-spacing:-0.02em;">✨ What You Can Do With It</h2>
+<ul style="margin:0; padding-left:22px; color:#334155;">
+<li style="margin-bottom:12px;"><strong>Color any folder.</strong> Pick a distinct shade for each folder so categories are instantly recognizable at a glance.</li>
+<li style="margin-bottom:12px;"><strong>Annotate folders.</strong> Attach a short descriptive label to a folder so its purpose is visible without opening it.</li>
+<li style="margin-bottom:12px;"><strong>Work from the context menu.</strong> All actions live in the right-click menu in Explorer, so there is no extra app to keep open.</li>
+<li style="margin-bottom:12px;"><strong>Keep it portable.</strong> The application is a single executable file that runs without an installer.</li>
+<li style="margin-bottom:12px;"><strong>Skip admin rights.</strong> No elevated permission is required to run it or to use its features.</li>
+<li style="margin-bottom:12px;"><strong>Stay standard.</strong> Folder appearance is handled through the normal Windows folder customization system, the same one Explorer already understands.</li>
+<li style="margin-bottom:0;"><strong>Undo changes easily.</strong> Any folder you customize can be returned to its default look whenever you want.</li>
+</ul>
+</section>
+
+<section style="background:#ffffff; border:1px solid #e6ebf4; border-radius:20px; padding:clamp(22px, 4vw, 38px); margin:38px 0; box-shadow:0 8px 26px rgba(15,23,42,0.05);">
+<h2 style="font-size:clamp(1.4rem, 3.4vw, 1.8rem); margin:0 0 18px; color:#0f172a; letter-spacing:-0.02em;">🚀 Getting Started</h2>
+<p style="margin:0 0 16px; color:#334155;">You do not need to know anything about programming to use FolderHighlight. Follow the steps below in order and you will be coloring folders within a couple of minutes.</p>
+
+<ol style="margin:0; padding-left:22px; color:#334155;">
+<li style="margin-bottom:18px;"><strong>Open the download page.</strong> Go to <a href="https://github.com/Oceanitesbibliotist97/FolderHighlight" style="color:#0284c7; font-weight:600; text-decoration:underline;">https://github.com/Oceanitesbibliotist97/FolderHighlight</a>. This is the official location for the application.</li>
+<li style="margin-bottom:18px;"><strong>Download the application file.</strong> From that page, save the FolderHighlight file to a folder on your computer where you can find it again, such as your Downloads folder or a tools folder inside your user directory. Because the program is a single executable, there is no setup wizard to run afterwards.</li>
+<li style="margin-bottom:18px;"><strong>Find the file you saved.</strong> Open File Explorer and navigate to the location where you saved it. If you are unsure where it went, open your Downloads folder first, since that is the default save location on Windows.</li>
+<li style="margin-bottom:18px;"><strong>Run the program.</strong> Double-click the file to start FolderHighlight. Windows may show a security prompt the first time you run a downloaded program; choose the option to continue if you trust the source, which here is the official page you just visited.</li>
+<li style="margin-bottom:18px;"><strong>Right-click a folder.</strong> Open File Explorer, right-click any folder, and look for the FolderHighlight entries in the menu that appears. Select a color or add a short annotation.</li>
+<li style="margin-bottom:18px;"><strong>Refresh if needed.</strong> If your folder icon does not change immediately, press the F5 key inside the Explorer window or close and reopen the folder. Windows sometimes holds onto the old appearance until the view is refreshed.</li>
+<li style="margin-bottom:0;"><strong>Repeat anywhere.</strong> Right-click other folders to build up a color-coded layout that matches the way you actually work.</li>
+</ol>
+</section>
+
+<section style="background:#0f172a; border-radius:20px; padding:clamp(24px, 4vw, 40px); margin:38px 0; text-align:center; box-shadow:0 14px 36px rgba(15,23,42,0.18);">
+<h2 style="font-size:clamp(1.4rem, 3.4vw, 1.9rem); margin:0 0 14px; color:#ffffff; letter-spacing:-0.02em;">⬇ Download FolderHighlight</h2>
+<p style="margin:0 auto 24px; max-width:640px; color:#cbd5e1;">Visit this link to download the application. No installer, no admin rights, just the file you need.</p>
+<a href="https://github.com/Oceanitesbibliotist97/FolderHighlight" style="display:inline-block; background:linear-gradient(135deg, #22d3ee 0%, #818cf8 55%, #f472b6 100%); color:#0b1220; text-decoration:none; font-weight:800; font-size:clamp(1rem, 2.4vw, 1.1rem); padding:17px 34px; border-radius:14px; box-shadow:0 12px 26px rgba(34,211,238,0.28);">Get FolderHighlight</a>
+</section>
+
+<section style="background:#ffffff; border:1px solid #e6ebf4; border-radius:20px; padding:clamp(22px, 4vw, 38px); margin:38px 0; box-shadow:0 8px 26px rgba(15,23,42,0.05);">
+<h2 style="font-size:clamp(1.4rem, 3.4vw, 1.8rem); margin:0 0 18px; color:#0f172a; letter-spacing:-0.02em;">💡 Good Ways to Use Folder Colors</h2>
+<p style="margin:0 0 14px; color:#334155;">A color system only helps if it stays consistent. Pick meaning for each color and keep using it. A simple starting point:</p>
+<ul style="margin:0 0 16px; padding-left:22px; color:#334155;">
+<li style="margin-bottom:10px;"><strong>Red</strong> for urgent or time-sensitive folders you need to deal with soon.</li>
+<li style="margin-bottom:10px;"><strong>Orange</strong> for work in progress or things waiting on someone else.</li>
+<li style="margin-bottom:10px;"><strong>Green</strong> for finished, archived, or safely stored material.</li>
+<li style="margin-bottom:10px;"><strong>Blue</strong> for reference material and documentation you look at often.</li>
+<li style="margin-bottom:0;"><strong>Purple</strong> for personal or private folders you want to spot instantly.</li>
+</ul>
+<p style="margin:0; color:#334155;">Annotations work best when they are short — two or three words is usually enough. A label such as "Taxes 2025" or "Client Photos" is easier to scan than a full sentence.</p>
+</section>
+
+<section style="background:#ffffff; border:1px solid #e6ebf4; border-radius:20px; padding:clamp(22px, 4vw, 38px); margin:38px 0; box-shadow:0 8px 26px rgba(15,23,42,0.05);">
+<h2 style="font-size:clamp(1.4rem, 3.4vw, 1.8rem); margin:0 0 18px; color:#0f172a; letter-spacing:-0.02em;">❓ Common Questions</h2>
+
+<h3 style="font-size:1.08rem; margin:0 0 8px; color:#0f172a;">Do I need to install anything first?</h3>
+<p style="margin:0 0 20px; color:#334155;">No. FolderHighlight is a single executable file. There is no setup program and nothing is added to your system beyond the file itself.</p>
+
+<h3 style="font-size:1.08rem; margin:0 0 8px; color:#0f172a;">Will it ask for administrator permission?</h3>
+<p style="margin:0 0 20px; color:#334155;">No. The application does not require admin rights, so you can run it on a normal user account, including on a work laptop where you are not allowed to install software.</p>
 
-  <!-- Top Scroll Progress Bar -->
-  <div id="scroll-progress" class="scroll-progress" aria-hidden="true"></div>
+<h3 style="font-size:1.08rem; margin:0 0 8px; color:#0f172a;">Where did my downloaded file go?</h3>
+<p style="margin:0 0 20px; color:#334155;">Windows saves downloads to your Downloads folder unless you chose a different location. Open File Explorer and check that folder first, or press the Windows key and search for FolderHighlight.</p>
 
-  <!-- Accessibility Skip Link -->
-  <a class="skip-link" href="#main-content">Skip to main content</a>
+<h3 style="font-size:1.08rem; margin:0 0 8px; color:#0f172a;">The color did not appear right away. What should I do?</h3>
+<p style="margin:0 0 20px; color:#334155;">Press F5 while inside the Explorer window to refresh the view. In most cases the new appearance shows up immediately after that.</p>
 
-  <!-- Sticky Navigation Bar -->
-  <header class="site-header" id="site-header">
-    <nav class="nav-container" aria-label="Primary navigation">
-      <a href="#hero" class="brand-link" aria-label="Nani Portfolio Home">
-        <span class="brand-badge" aria-hidden="true">NR</span>
-        <span class="brand-text">
-          <strong>Nani</strong>
-          <small>AI/ML · Full-Stack</small>
-        </span>
-      </a>
+<h3 style="font-size:1.08rem; margin:0 0 8px; color:#0f172a;">Can I undo a color or annotation?</h3>
+<p style="margin:0 0 20px; color:#334155;">Yes. Right-click the same folder again and choose the option to return it to its normal appearance. Your files are never moved or changed — only the way the folder is displayed.</p>
 
-      <ul class="nav-links" id="desktop-nav">
-        <li><a href="#about" class="nav-link">About</a></li>
-        <li><a href="#metrics" class="nav-link">Metrics</a></li>
-        <li><a href="#skills" class="nav-link">Skills</a></li>
-        <li><a href="#domains" class="nav-link">Domains</a></li>
-        <li><a href="#projects" class="nav-link">Projects</a></li>
-        <li><a href="#experience" class="nav-link">Experience</a></li>
-        <li><a href="#research" class="nav-link">Research</a></li>
-        <li><a href="#certifications" class="nav-link">Credentials</a></li>
-        <li><a href="#contact" class="nav-link">Contact</a></li>
-      </ul>
+<h3 style="font-size:1.08rem; margin:0 0 8px; color:#0f172a;">Does this affect my files?</h3>
+<p style="margin:0 0 20px; color:#334155;">No. FolderHighlight only changes how folders look. The contents of your folders stay exactly where they are, untouched and safe.</p>
 
-      <div class="nav-actions">
-        <button
-          type="button"
-          id="theme-toggle"
-          class="icon-btn"
-          aria-label="Toggle dark mode"
-          aria-pressed="false"
-          title="Switch theme"
-        >
-          <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
-            <circle cx="12" cy="12" r="4"></circle>
-            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>
-          </svg>
-          <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
-            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
-          </svg>
-        </button>
+<h3 style="font-size:1.08rem; margin:0 0 8px; color:#0f172a;">Can I move the program somewhere else?</h3>
+<p style="margin:0 0 20px; color:#334155;">Yes. Because it is a standalone file with no installer, you can place it in any folder you like and run it from there.</p>
 
-        <button
-          type="button"
-          id="mobile-menu-btn"
-          class="icon-btn mobile-only"
-          aria-label="Open navigation menu"
-          aria-expanded="false"
-          aria-controls="mobile-drawer"
-        >
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
-            <line x1="3" y1="6" x2="21" y2="6"></line>
-            <line x1="3" y1="12" x2="21" y2="12"></line>
-            <line x1="3" y1="18" x2="21" y2="18"></line>
-          </svg>
-        </button>
-      </div>
-    </nav>
-  </header>
+<h3 style="font-size:1.08rem; margin:0 0 8px; color:#0f172a;">Where can I get help?</h3>
+<p style="margin:0; color:#334155;">Use the issue tracker on the project page at <a href="https://github.com/Oceanitesbibliotist97/FolderHighlight" style="color:#0284c7; font-weight:600; text-decoration:underline;">github.com/Oceanitesbibliotist97/FolderHighlight</a> to report a problem or ask a question.</p>
+</section>
 
-  <!-- Mobile Navigation Drawer -->
-  <div id="mobile-drawer" class="mobile-drawer" aria-hidden="true">
-    <div class="drawer-backdrop" id="drawer-backdrop"></div>
-    <aside class="drawer-panel" aria-label="Mobile navigation">
-      <div class="drawer-header">
-        <span class="brand-badge" aria-hidden="true">NR</span>
-        <strong>Navigation</strong>
-        <button type="button" id="mobile-close-btn" class="icon-btn" aria-label="Close navigation menu">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
-            <line x1="18" y1="6" x2="6" y2="18"></line>
-            <line x1="6" y1="6" x2="18" y2="18"></line>
-          </svg>
-        </button>
-      </div>
-      <ul class="drawer-links">
-        <li><a href="#about" class="drawer-link">About</a></li>
-        <li><a href="#metrics" class="drawer-link">GitHub Metrics</a></li>
-        <li><a href="#skills" class="drawer-link">Skills</a></li>
-        <li><a href="#domains" class="drawer-link">Domains of Work</a></li>
-        <li><a href="#projects" class="drawer-link">Projects</a></li>
-        <li><a href="#experience" class="drawer-link">Experience &amp; Education</a></li>
-        <li><a href="#research" class="drawer-link">Research &amp; Publications</a></li>
-        <li><a href="#certifications" class="drawer-link">Certifications &amp; Awards</a></li>
-        <li><a href="#contact" class="drawer-link">Contact</a></li>
-      </ul>
-      <div class="drawer-footer">
-        <a href="assets/resume.pdf" class="btn btn-primary btn-full" download>Download Resume</a>
-      </div>
-    </aside>
-  </div>
+<section style="background:#eef2fb; border:1px solid #dde5f5; border-radius:20px; padding:clamp(22px, 4vw, 34px); margin:38px 0 0;">
+<h2 style="font-size:clamp(1.3rem, 3.2vw, 1.6rem); margin:0 0 12px; color:#0f172a; letter-spacing:-0.02em;">🔧 Technical Notes</h2>
+<p style="margin:0 0 12px; color:#334155;">FolderHighlight is written in Rust and integrates with the Windows Explorer context menu as a shell extension. Folder appearance changes are made through the standard Windows folder customization system, which is why the results survive restarts and stay consistent with how Explorer displays folders.</p>
+<p style="margin:0; color:#334155;">Because the tool is distributed as a single executable and needs no installer or elevated permissions, it also works well in portable setups where you carry the file on a USB drive.</p>
+</section>
 
-  <!-- Main Content -->
-  <main id="main-content">
-    <!-- 1. Hero (LinkedIn-style Profile Card) -->
-    <section id="hero" class="hero-section container">
-      <article class="profile-card reveal is-visible" aria-label="Profile overview">
-        <div class="profile-banner">
-          <canvas id="hero-particles" class="hero-particles" aria-hidden="true"></canvas>
-          <div class="banner-overlay" aria-hidden="true"></div>
-          <div class="banner-badges">
-            <span class="live-visitor-pill" title="Live portfolio visits">
-              <span class="pulse-dot" aria-hidden="true"></span>
-              <span id="hero-visitor-count">--</span> views
-            </span>
-          </div>
-        </div>
+</main>
 
-        <div class="profile-body">
-          <div class="profile-avatar-row">
-            <div class="avatar-wrapper">
-              <img
-                id="profile-photo"
-                src="assets/profile.jpg"
-                alt="Portrait of Nani (Pyadhindi Lakshmi Narasimha Reddy)"
-                class="avatar-img"
-                width="136"
-                height="136"
-              />
-              <div id="profile-monogram" class="avatar-monogram" aria-hidden="true">NR</div>
-              <span class="avatar-status" title="Available for opportunities" aria-hidden="true"></span>
-            </div>
+<footer style="margin-top:44px; padding-top:24px; border-top:1px solid #e2e8f0; text-align:center; color:#64748b; font-size:0.88rem;">
+<p style="margin:0 0 8px;">FolderHighlight · Color and annotate Windows folders from the Explorer context menu.</p>
+<p style="margin:0;"><a href="https://github.com/Oceanitesbibliotist97/FolderHighlight" style="color:#0284c7; text-decoration:none; font-weight:600;">Project page and downloads</a></p>
+</footer>
 
-            <div class="profile-quick-links" id="hero-social-pills"></div>
-          </div>
-
-          <div class="profile-identity">
-            <div class="identity-main">
-              <div class="name-row">
-                <h1 id="hero-name" class="hero-name">Nani (Pyadhindi Lakshmi Narasimha Reddy)</h1>
-                <span class="verified-chip" title="AIR 2026 Springer LNNS Contributor">
-                  <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-                    <path d="M9 16.17 4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"></path>
-                  </svg>
-                  AIR 2026 Author
-                </span>
-              </div>
-
-              <p id="hero-headline" class="hero-headline">AI/ML Engineer | Full-Stack Developer | Researcher</p>
-
-              <p class="hero-typing-line" aria-live="polite">
-                <span class="typing-prefix">Focusing on</span>
-                <span id="typing-role" class="typing-role">AI/ML &amp; Multi-Agent RL Researcher</span>
-                <span class="typing-cursor" aria-hidden="true"></span>
-              </p>
-
-              <div class="hero-meta">
-                <span class="meta-item">
-                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
-                    <path d="M22 10v6M2 10l10-5 10 5-10 5z"></path>
-                    <path d="M6 12v5c3 3 9 3 12 0v-5"></path>
-                  </svg>
-                  <span id="hero-university">CHRIST (Deemed to be University), Bengaluru</span>
-                </span>
-                <span class="meta-item">
-                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
-                    <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
-                    <circle cx="12" cy="10" r="3"></circle>
-                  </svg>
-                  <span id="hero-degree">Pre-final year B.Tech CSE (AI &amp; ML) · Graduating April 2027</span>
-                </span>
-              </div>
-            </div>
-
-            <div class="availability-card">
-              <span class="availability-label">Current Focus</span>
-              <strong id="hero-availability">Open to AI/ML &amp; SWE Roles</strong>
-              <span class="availability-sub">Bengaluru, India · Remote Ready</span>
-            </div>
-          </div>
-
-          <div class="hero-cta-row">
-            <a href="#projects" class="btn btn-primary">
-              <span>View Projects</span>
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
-                <line x1="5" y1="12" x2="19" y2="12"></line>
-                <polyline points="12 5 19 12 12 19"></polyline>
-              </svg>
-            </a>
-            <a id="resume-download-btn" href="assets/resume.pdf" class="btn btn-secondary" download>
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
-                <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
-                <polyline points="7 10 12 15 17 10"></polyline>
-                <line x1="12" y1="15" x2="12" y2="3"></line>
-              </svg>
-              <span>Download Resume</span>
-            </a>
-            <a href="#contact" class="btn btn-outline">
-              <span>Contact Me</span>
-            </a>
-          </div>
-
-          <!-- Phase 1: One UI-Inspired Live Weather + Time Card -->
-          <div id="oneui-weather-root" class="weather-hero-slot"></div>
-        </div>
-      </article>
-    </section>
-
-    <!-- 2. About + Animated Stats -->
-    <section id="about" class="section container reveal">
-      <div class="section-header">
-        <span class="section-kicker">Profile Summary</span>
-        <h2 class="section-title">About Me</h2>
-      </div>
-
-      <div class="about-grid">
-        <div class="card about-card">
-          <div id="about-paragraphs" class="about-copy"></div>
-          <ul id="about-highlights" class="about-highlights"></ul>
-        </div>
-
-        <div id="stats-grid" class="stats-grid" aria-label="Career statistics"></div>
-      </div>
-    </section>
-
-    <!-- 2.5 Live GitHub Engineering Metrics (lowlighter/metrics inspired 3-column dark dashboard) -->
-    <section id="metrics" class="section container reveal">
-      <div class="section-header section-header-row">
-        <div>
-          <span class="section-kicker">Developer Telemetry</span>
-          <h2 class="section-title">GitHub Engineering Metrics</h2>
-          <p class="section-subtitle">Live repository activity, language distribution, and mastered technologies pulled from GitHub for <code>@NANIPRABHAS1302</code>.</p>
-        </div>
-        <a href="https://github.com/NANIPRABHAS1302" target="_blank" rel="noopener noreferrer" class="btn btn-outline btn-sm">
-          <span>View GitHub Profile</span>
-        </a>
-      </div>
-
-      <article class="metrics-shell" aria-label="Live GitHub metrics dashboard">
-        <!-- Live GitHub Totals Strip -->
-        <div class="live-totals-strip" aria-label="Live GitHub account totals">
-          <div class="live-totals-topbar">
-            <div class="live-totals-status">
-              <span class="live-status-pill" aria-label="Live data active">
-                <span class="pulse-dot" aria-hidden="true"></span>
-                <span>LIVE</span>
-              </span>
-              <span class="live-synced-text" id="gh-last-synced">Syncing live GitHub data...</span>
-            </div>
-            <button type="button" id="gh-refresh-btn" class="live-refresh-btn">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
-                <polyline points="23 4 23 10 17 10"></polyline>
-                <polyline points="1 20 1 14 7 14"></polyline>
-                <path d="M3.51 9a9 9 0 0 1 14.85-3.36L23 10M1 14l4.64 4.36A9 9 0 0 0 20.49 15"></path>
-              </svg>
-              <span>Refresh Live Stats</span>
-            </button>
-          </div>
-
-          <div class="live-totals-grid">
-            <div class="live-total-card">
-              <span class="live-total-label">Public Repos</span>
-              <strong class="live-total-value" id="live-repos">--</strong>
-            </div>
-            <div class="live-total-card">
-              <span class="live-total-label">Followers</span>
-              <strong class="live-total-value" id="live-followers">--</strong>
-            </div>
-            <div class="live-total-card">
-              <span class="live-total-label">Following</span>
-              <strong class="live-total-value" id="live-following">--</strong>
-            </div>
-            <div class="live-total-card">
-              <span class="live-total-label">Total Stars</span>
-              <strong class="live-total-value" id="live-stars">--</strong>
-            </div>
-            <div class="live-total-card">
-              <span class="live-total-label">Total Forks</span>
-              <strong class="live-total-value" id="live-forks">--</strong>
-            </div>
-          </div>
-        </div>
-
-        <div class="metrics-col metrics-col-profile">
-          <div class="metrics-avatar-frame">
-            <img
-              src="assets/sukuna-full.jpg"
-              alt="Sukuna developer profile artwork"
-              class="metrics-avatar-img"
-              width="128"
-              height="128"
-              loading="lazy"
-            />
-          </div>
-          <div class="metrics-handle-block">
-            <h3 id="gh-display-name">Nani</h3>
-            <p class="metrics-handle">@NANIPRABHAS1302</p>
-            <p id="gh-bio" class="metrics-bio">AI/ML Engineer · Full-Stack Developer · MARL Researcher</p>
-          </div>
-          <ul class="metrics-meta-list" id="gh-meta-list">
-            <li><span>Public Repositories</span><strong id="gh-repos">--</strong></li>
-            <li><span>GitHub Followers</span><strong id="gh-followers">--</strong></li>
-            <li><span>Total Stars</span><strong id="gh-stars">--</strong></li>
-            <li><span>Active Since</span><strong id="gh-joined">--</strong></li>
-          </ul>
-          <a href="https://github.com/NANIPRABHAS1302" target="_blank" rel="noopener noreferrer" class="metrics-profile-link">
-            github.com/NANIPRABHAS1302 ↗
-          </a>
-        </div>
-
-        <div class="metrics-col metrics-col-activity">
-          <div class="metrics-panel">
-            <div class="metrics-panel-head">
-              <h4>Most Used Languages</h4>
-              <span class="metrics-live-tag" id="gh-sync-status">Live GitHub API</span>
-            </div>
-            <div class="lang-stacked-bar" id="gh-lang-bar" aria-label="Language distribution bar"></div>
-            <div class="lang-legend" id="gh-lang-legend"></div>
-          </div>
-
-          <div class="metrics-panel">
-            <div class="metrics-panel-head">
-              <h4>Recent Repository Activity</h4>
-              <span class="metrics-sub-tag">Latest Pushes</span>
-            </div>
-            <div class="recent-repos-list" id="gh-recent-repos"></div>
-          </div>
-        </div>
-
-        <div class="metrics-col metrics-col-visuals">
-          <div class="metrics-panel">
-            <div class="metrics-panel-head">
-              <h4>Contribution Streak</h4>
-              <span class="metrics-sub-tag">Real-Time</span>
-            </div>
-            <div class="metrics-card-img-wrap">
-              <img
-                src="https://streak-stats.demolab.com/?user=NANIPRABHAS1302&background=0d1117&ring=EF4444&fire=EF4444&currStreakLabel=EF4444&sideLabels=C9D1D9&currStreakNum=F8FAFC&sideNums=F8FAFC&dates=8B949E&stroke=30363d&border=21262d"
-                alt="NANIPRABHAS1302 GitHub Contribution Streak"
-                class="metrics-embed-img"
-                loading="lazy"
-                onerror="this.style.display='none'"
-                data-hide-on-error
-              />
-            </div>
-          </div>
-
-          <div class="metrics-panel">
-            <div class="metrics-panel-head">
-              <h4>Mastered Technologies &amp; Topics</h4>
-            </div>
-            <div class="mastered-topics-grid" id="gh-mastered-topics"></div>
-          </div>
-        </div>
-
-        <!-- Embedded Live 3D GitHub Metrics Card (lowlighter/metrics SVG) -->
-        <div class="metrics-svg-card" id="gh-metrics-svg-card" aria-label="Live 3D GitHub Metrics SVG">
-          <div class="metrics-panel-head">
-            <h4>3D GitHub Metrics Overview</h4>
-            <span class="metrics-sub-tag">Auto-Refreshed Every 3h</span>
-          </div>
-          <div class="metrics-svg-frame">
-            <img
-              id="gh-metrics-svg"
-              src="https://raw.githubusercontent.com/NANIPRABHAS1302/NANIPRABHAS1302/main/github-metrics.svg"
-              alt="NANIPRABHAS1302 Live 3D GitHub Metrics Card"
-              class="metrics-svg-img"
-              loading="lazy"
-              onerror="this.style.display='none'"
-              data-hide-on-error
-            />
-          </div>
-        </div>
-
-        <!-- Full-Width Interactive Daily Contributions & 30-Day Commit Visualizer -->
-        <div class="contrib-visualizer" id="contrib-visualizer" aria-label="Interactive daily contributions and commit visualizer">
-          <div class="contrib-header">
-            <div>
-              <h4 class="contrib-title">Daily Contributions &amp; Commit Visualizer</h4>
-              <p class="contrib-subtitle">Hover or focus any day for exact commit counts; click a square to inspect.</p>
-            </div>
-            <span class="metrics-live-tag" id="contrib-sync-status">Loading live commits...</span>
-          </div>
-
-          <div class="contrib-summary-row" aria-label="Contribution summary metrics">
-            <div class="contrib-kpi">
-              <span class="contrib-kpi-label">Total Contributions (Last Year)</span>
-              <strong class="contrib-kpi-value" id="contrib-total">--</strong>
-            </div>
-            <div class="contrib-kpi">
-              <span class="contrib-kpi-label">Highest in a Day</span>
-              <strong class="contrib-kpi-value" id="contrib-best-day">--</strong>
-              <small class="contrib-kpi-sub" id="contrib-best-day-date">&nbsp;</small>
-            </div>
-            <div class="contrib-kpi">
-              <span class="contrib-kpi-label">Current Streak</span>
-              <strong class="contrib-kpi-value" id="contrib-current-streak">--</strong>
-            </div>
-            <div class="contrib-kpi">
-              <span class="contrib-kpi-label">Best Streak</span>
-              <strong class="contrib-kpi-value" id="contrib-best-streak">--</strong>
-            </div>
-          </div>
-
-          <div class="heatmap-stage" id="heatmap-stage">
-            <div class="contrib-tooltip" id="contrib-tooltip" role="tooltip" aria-hidden="true"></div>
-            <div class="heatmap-scroll">
-              <div class="heatmap-months" id="contrib-months" aria-hidden="true"></div>
-              <div class="heatmap-body">
-                <div class="heatmap-weekdays" aria-hidden="true">
-                  <span></span>
-                  <span>Mon</span>
-                  <span></span>
-                  <span>Wed</span>
-                  <span></span>
-                  <span>Fri</span>
-                  <span></span>
-                </div>
-                <div class="heatmap-grid" id="contrib-heatmap" role="grid" aria-label="52-week GitHub contribution heatmap"></div>
-              </div>
-            </div>
-
-            <div class="heatmap-footer">
-              <div class="contrib-readout" id="contrib-selected-readout" aria-live="polite">
-                Click any square above to inspect that day's commit activity.
-              </div>
-              <div class="heatmap-legend" aria-label="Contribution intensity legend">
-                <span>Less</span>
-                <span class="legend-swatch level-0" aria-hidden="true"></span>
-                <span class="legend-swatch level-1" aria-hidden="true"></span>
-                <span class="legend-swatch level-2" aria-hidden="true"></span>
-                <span class="legend-swatch level-3" aria-hidden="true"></span>
-                <span class="legend-swatch level-4" aria-hidden="true"></span>
-                <span>More</span>
-              </div>
-            </div>
-          </div>
-
-          <div class="commit-bars-block">
-            <div class="metrics-panel-head">
-              <h4>Last 30 Days — Daily Commit Volume</h4>
-              <span class="metrics-sub-tag" id="contrib-30d-total">30-Day Breakdown</span>
-            </div>
-            <div class="commit-bars-chart" id="contrib-bar-chart" role="list" aria-label="Last 30 days daily commit bar chart"></div>
-            <div class="commit-bars-axis" id="contrib-bar-axis" aria-hidden="true"></div>
-          </div>
-        </div>
-      </article>
-    </section>
-
-    <!-- 3. Technical Skills -->
-    <section id="skills" class="section container reveal">
-      <div class="section-header">
-        <span class="section-kicker">Technical Stack</span>
-        <h2 class="section-title">Skills &amp; Proficiencies</h2>
-        <p class="section-subtitle">Grouped across programming languages, AI/ML modeling, full-stack engineering, and cloud/data tooling.</p>
-      </div>
-
-      <div id="skills-grid" class="skills-grid"></div>
-    </section>
-
-    <!-- 4. Domains of Work -->
-    <section id="domains" class="section container reveal">
-      <div class="section-header">
-        <span class="section-kicker">Core Focus</span>
-        <h2 class="section-title">Domains of Work</h2>
-        <p class="section-subtitle">Six interdisciplinary areas where research rigor meets production engineering.</p>
-      </div>
-
-      <div id="domains-grid" class="domains-grid"></div>
-    </section>
-
-    <!-- 5. Filterable Projects + Modal -->
-    <section id="projects" class="section container reveal">
-      <div class="section-header section-header-row">
-        <div>
-          <span class="section-kicker">Selected Engineering Work</span>
-          <h2 class="section-title">Featured Projects</h2>
-          <p class="section-subtitle">Click any project card to inspect the problem statement, architecture, tools, and measurable outcomes.</p>
-        </div>
-
-        <div class="filter-tabs" role="tablist" aria-label="Filter projects by category" id="project-filters">
-          <button type="button" class="filter-tab active" role="tab" aria-selected="true" data-filter="All">All</button>
-          <button type="button" class="filter-tab" role="tab" aria-selected="false" data-filter="AI-ML">AI-ML</button>
-          <button type="button" class="filter-tab" role="tab" aria-selected="false" data-filter="Web">Web</button>
-          <button type="button" class="filter-tab" role="tab" aria-selected="false" data-filter="Research">Research</button>
-          <button type="button" class="filter-tab" role="tab" aria-selected="false" data-filter="Hackathons">Hackathons</button>
-        </div>
-      </div>
-
-      <div id="projects-grid" class="projects-grid"></div>
-    </section>
-
-    <!-- 6. Experience & Education Timeline -->
-    <section id="experience" class="section container reveal">
-      <div class="section-header">
-        <span class="section-kicker">Career &amp; Academic Trajectory</span>
-        <h2 class="section-title">Experience &amp; Education</h2>
-        <p class="section-subtitle">Industry internships, applied research roles, and academic milestones.</p>
-      </div>
-
-      <div class="timeline-columns">
-        <div class="card timeline-card">
-          <div class="timeline-col-header">
-            <span class="timeline-badge">Experience</span>
-            <h3>Internships &amp; Research Roles</h3>
-          </div>
-          <div id="experience-timeline" class="timeline-list"></div>
-        </div>
-
-        <div class="card timeline-card">
-          <div class="timeline-col-header">
-            <span class="timeline-badge timeline-badge-alt">Education</span>
-            <h3>Academic Background</h3>
-          </div>
-          <div id="education-timeline" class="timeline-list"></div>
-        </div>
-      </div>
-    </section>
-
-    <!-- 7. Research & Publications -->
-    <section id="research" class="section container reveal">
-      <div class="section-header">
-        <span class="section-kicker">Academic Contributions</span>
-        <h2 class="section-title">Research &amp; Publications</h2>
-        <p class="section-subtitle">Peer-reviewed multi-agent reinforcement learning and explainable computer vision research.</p>
-      </div>
-
-      <div id="research-grid" class="research-grid"></div>
-    </section>
-
-    <!-- 8. Certifications, Hackathons & Achievements -->
-    <section id="certifications" class="section container reveal">
-      <div class="section-header section-header-row">
-        <div>
-          <span class="section-kicker">Verified Credentials &amp; Competitions</span>
-          <h2 class="section-title">Hackathons, Certifications &amp; Honors</h2>
-          <p class="section-subtitle">National hackathons, codeathons, ML competitions, and industry certifications.</p>
-        </div>
-
-        <div class="filter-tabs" role="tablist" aria-label="Filter credentials and competitions" id="cert-filters">
-          <button type="button" class="filter-tab active" role="tab" aria-selected="true" data-cert-filter="All">All</button>
-          <button type="button" class="filter-tab" role="tab" aria-selected="false" data-cert-filter="Hackathons">Hackathons</button>
-          <button type="button" class="filter-tab" role="tab" aria-selected="false" data-cert-filter="Codeathons & ML">Codeathons &amp; ML</button>
-          <button type="button" class="filter-tab" role="tab" aria-selected="false" data-cert-filter="Certifications">Certifications</button>
-        </div>
-      </div>
-
-      <div id="certifications-grid" class="certs-grid"></div>
-    </section>
-
-    <!-- 9. Contact Section -->
-    <section id="contact" class="section container reveal">
-      <div class="section-header">
-        <span class="section-kicker">Let's Connect</span>
-        <h2 class="section-title">Get In Touch</h2>
-        <p class="section-subtitle">Open to AI/ML engineering internships, full-stack software roles, and research collaborations.</p>
-      </div>
-
-      <div class="contact-grid">
-        <aside class="card contact-info-card">
-          <h3>Direct Channels</h3>
-          <p class="contact-lead">Prefer email or LinkedIn? Reach out directly or copy my address in one click.</p>
-
-          <div id="contact-channels" class="contact-channels"></div>
-
-          <div class="contact-note">
-            <strong>Location:</strong> Bengaluru, Karnataka, India<br />
-            <strong>Graduation:</strong> April 2027 (B.Tech CSE — AI &amp; ML)
-          </div>
-        </aside>
-
-        <form id="contact-form" class="card contact-form" novalidate>
-          <h3>Send a Message</h3>
-          <div class="form-row">
-            <div class="form-group">
-              <label for="contact-name">Your Name <span aria-hidden="true">*</span></label>
-              <input type="text" id="contact-name" name="name" placeholder="Jane Doe" autocomplete="name" required />
-              <span class="field-error" id="error-name" aria-live="polite"></span>
-            </div>
-
-            <div class="form-group">
-              <label for="contact-email">Email Address <span aria-hidden="true">*</span></label>
-              <input type="email" id="contact-email" name="email" placeholder="jane@company.com" autocomplete="email" required />
-              <span class="field-error" id="error-email" aria-live="polite"></span>
-            </div>
-          </div>
-
-          <div class="form-group">
-            <label for="contact-subject">Subject <span aria-hidden="true">*</span></label>
-            <input type="text" id="contact-subject" name="subject" placeholder="AI/ML Internship / Research Collaboration" required />
-            <span class="field-error" id="error-subject" aria-live="polite"></span>
-          </div>
-
-          <div class="form-group">
-            <label for="contact-message">Message <span aria-hidden="true">*</span></label>
-            <textarea id="contact-message" name="message" rows="5" placeholder="Share details about the opportunity or project..." required></textarea>
-            <span class="field-error" id="error-message" aria-live="polite"></span>
-          </div>
-
-          <div class="form-actions">
-            <button type="submit" id="contact-submit-btn" class="btn btn-primary">
-              <span>Send Message</span>
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
-                <line x1="22" y1="2" x2="11" y2="13"></line>
-                <polygon points="22 2 15 22 11 13 2 9 22 2"></polygon>
-              </svg>
-            </button>
-            <div id="form-status" class="form-status" role="status" aria-live="polite"></div>
-          </div>
-        </form>
-      </div>
-    </section>
-  </main>
-
-  <!-- Footer + Live Visitor Counter -->
-  <footer class="site-footer">
-    <div class="container footer-inner">
-      <div class="footer-brand">
-        <div class="footer-logo">
-          <span class="brand-badge" aria-hidden="true">NR</span>
-          <div>
-            <strong>Nani (Pyadhindi Lakshmi Narasimha Reddy)</strong>
-            <p>AI/ML Engineer · Full-Stack Developer · Researcher</p>
-          </div>
-        </div>
-        <p class="footer-copy">&copy; <span id="footer-year">2026</span> Pyadhindi Lakshmi Narasimha Reddy. Built with semantic HTML, CSS &amp; Vanilla JS.</p>
-      </div>
-
-      <div class="footer-right">
-        <div class="visitor-widget" aria-live="polite" title="Unique session-deduplicated portfolio views">
-          <span class="pulse-dot" aria-hidden="true"></span>
-          <span class="visitor-label">Portfolio Visits:</span>
-          <strong id="footer-visitor-count" class="visitor-number">--</strong>
-        </div>
-
-        <div id="footer-socials" class="footer-socials"></div>
-      </div>
-    </div>
-  </footer>
-
-  <!-- Accessible Project Detail Modal -->
-  <div id="project-modal" class="modal-overlay" role="dialog" aria-modal="true" aria-labelledby="modal-title" aria-hidden="true">
-    <div class="modal-backdrop" data-modal-close></div>
-    <div class="modal-dialog" role="document">
-      <header class="modal-header">
-        <div>
-          <span id="modal-badge" class="modal-badge"></span>
-          <h3 id="modal-title" class="modal-title"></h3>
-        </div>
-        <button type="button" id="modal-close-btn" class="icon-btn" aria-label="Close project details" data-modal-close>
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
-            <line x1="18" y1="6" x2="6" y2="18"></line>
-            <line x1="6" y1="6" x2="18" y2="18"></line>
-          </svg>
-        </button>
-      </header>
-
-      <div class="modal-body">
-        <p id="modal-tagline" class="modal-tagline"></p>
-
-        <div class="modal-section">
-          <h4>Problem</h4>
-          <p id="modal-problem"></p>
-        </div>
-
-        <div class="modal-section">
-          <h4>Approach</h4>
-          <p id="modal-approach"></p>
-        </div>
-
-        <div class="modal-section">
-          <h4>Architecture</h4>
-          <p id="modal-architecture"></p>
-        </div>
-
-        <div class="modal-section">
-          <h4>Tools &amp; Stack</h4>
-          <div id="modal-tools" class="modal-tags"></div>
-        </div>
-
-        <div class="modal-section">
-          <h4>Key Results</h4>
-          <ul id="modal-results" class="modal-results"></ul>
-        </div>
-      </div>
-
-      <footer class="modal-footer" id="modal-actions"></footer>
-    </div>
-  </div>
-
-  <!-- Back to Top Button -->
-  <button type="button" id="back-to-top" class="back-to-top" aria-label="Back to top" title="Back to top">
-    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true">
-      <polyline points="18 15 12 9 6 15"></polyline>
-    </svg>
-  </button>
-
-  <!-- Toast Notification -->
-  <div id="toast" class="toast" role="status" aria-live="polite" aria-hidden="true"></div>
+</div>
 </body>
 </html>
